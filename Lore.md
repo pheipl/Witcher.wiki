@@ -53,6 +53,8 @@ Types for now:
 <a name="Wolvar"></a>
 ### Wolvar
 
+Basically wolf people, but not cursed or "turned", they were all born this way. Maybe dark origin? Will see.
+
 <!-- ________________________________________________________________________________________________ -->
 
 <a name="Demons"></a>
