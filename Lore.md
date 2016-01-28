@@ -8,18 +8,28 @@
 <a name="Races"></a>
 # Races
 
-### Dwemer
+* [Dwarfs](#Dwarfs)
+* [Nords](#Nords)
+* [Elfs](#Elfs)
+
+
+<!-- ________________________________________________________________________________________________ -->
+
+<a name="Dwarfs"></a>
+### Dwarfs
 
 Visually similar to humans in appearance, but closer related to Nords.
 
 <!-- ________________________________________________________________________________________________ -->
 
+<a name="Nords"></a>
 ### Nords
 
 Visually similar to humans, Nords are much taller, more muscular, longer lived. Culturally different, no mages just druids, not as good craftsmen as Dwemer but rune-crafters.
 
 <!-- ________________________________________________________________________________________________ -->
 
+<a name="Elfs"></a>
 ### Elfs
 
 Different variety of elfs, will think of later. Generally speaking not as great craftsmen as Dwemer
@@ -33,5 +43,6 @@ Different variety of elfs, will think of later. Generally speaking not as great 
 
 <!-- ________________________________________________________________________________________________ -->
 
-
+test
+test
 #########################################################################################################################
