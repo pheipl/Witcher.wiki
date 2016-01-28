@@ -14,6 +14,7 @@
 * [Wolvar](#Wolvar)
 * [Demons](#Demons)
 * [Angels](#Angels)
+* [Others](#Others)
 
 
 <!-- ________________________________________________________________________________________________ -->
@@ -68,6 +69,13 @@ No biblical conotation, maybe similar to wow. Demons contain various sub-species
 ### Angels
 
 Might change name, no religios conotation or symbolism, just flying humanoids
+
+<!-- ________________________________________________________________________________________________ -->
+
+<a name="Others"></a>
+### Others
+
+Tenno / Warframes.
 
 #########################################################################################################################
 
