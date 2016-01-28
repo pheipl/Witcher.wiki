@@ -58,10 +58,14 @@ Types for now:
 <a name="Demons"></a>
 ### Demons
 
+No biblical conotation, maybe similar to wow. Demons contain various sub-species, all united by a similar genetic makeup, and looks. Could make them capable of breeding with just about anything, or maybe some sort of virus.
+
 <!-- ________________________________________________________________________________________________ -->
 
 <a name="Angels"></a>
 ### Angels
+
+Might change name, no religios conotation or symbolism, just flying humanoids
 
 #########################################################################################################################
 
