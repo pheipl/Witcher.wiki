@@ -11,6 +11,8 @@
 * [Dwarfs](#Dwarfs)
 * [Nords](#Nords)
 * [Elfs](#Elfs)
+* [Wolvar](#Wolvar)
+* [Demon](#Demon)
 
 
 <!-- ________________________________________________________________________________________________ -->
@@ -18,21 +20,42 @@
 <a name="Dwarfs"></a>
 ### Dwarfs
 
-Visually similar to humans in appearance, but closer related to Nords.
+Visually similar to humans, but closer related to Nords. Dwarfs is simply the name, they are not actually short of stature, just slightly shorter than your average human.
+Magically impaired, instead can craft magical tools. Will expand on this, idea is that they're not technologically advanced, but simply are capable of making tools that use magic instead of them; they are still at an early state.
 
 <!-- ________________________________________________________________________________________________ -->
 
 <a name="Nords"></a>
 ### Nords
 
-Visually similar to humans, Nords are much taller, more muscular, longer lived. Culturally different, no mages just druids, not as good craftsmen as Dwemer but rune-crafters.
+Visually similar to humans, Nords are much taller, more muscular, longer lived. Culturally different, no mages just druids, not as good craftsmen as dwarfs but instead are capable of capturing magic in runes and rune-scrolls. Can craft bombs and offensive devices that use magic, runes so complex they can make cities float. But later, now still in early stages.
 
 <!-- ________________________________________________________________________________________________ -->
 
 <a name="Elfs"></a>
 ### Elfs
 
-Different variety of elfs, will think of later. Generally speaking not as great craftsmen as Dwemer
+Different variety of elfs, will think of later. Generally speaking not as great craftsmen as dwarfs, but with so long lives, they make extremly well balanced weapons, diverse weapons, diverse fighting styles, which they have time to master like no other. Some are magically attuned, others are not.
+
+Types for now:
+
+* Sylvan Elves
+* City Elves
+* Half Elves
+* Jungle Elves
+* High Elves
+* Imperial Elves
+* Demon Elves
+
+<!-- ________________________________________________________________________________________________ -->
+
+<a name="Wolvar"></a>
+### Wolvar
+
+<!-- ________________________________________________________________________________________________ -->
+
+<a name="Demon"></a>
+### Demon
 
 #########################################################################################################################
 
